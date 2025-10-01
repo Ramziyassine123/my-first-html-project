@@ -1,0 +1,158 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2rem 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #764ba2;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+/* Main Content Container */
+main {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+/* Section Styles */
+section {
+  background-color: white;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #667eea;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #764ba2;
+  padding-bottom: 0.5rem;
+}
+
+section p {
+  font-size: 1.1rem;
+  text-align: justify;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+/* List Styles */
+#benefits ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#benefits ul li {
+  padding: 1rem 1rem 1rem 3rem;
+  margin-bottom: 0.8rem;
+  background-color: #f8f9fa;
+  border-left: 4px solid #667eea;
+  border-radius: 6px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+#benefits ul li:hover {
+  background-color: #e9ecef;
+  transform: translateX(10px);
+}
+
+#benefits ul li::before {
+  content: "♪";
+  position: absolute;
+  left: 1rem;
+  color: #764ba2;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Blockquote Styles */
+blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #555;
+  padding: 1.5rem 2rem;
+  margin: 1.5rem 0;
+  background: linear-gradient(to right, #f8f9fa 0%, #e9ecef 100%);
+  border-left: 5px solid #667eea;
+  border-radius: 8px;
+  position: relative;
+}
+
+blockquote::before {
+  content: "";
+  font-size: 4rem;
+  color: #764ba2;
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  opacity: 0.3;
+}
+
+/* Footer Styles */
+footer {
+  background-color: rgba(255, 255, 255, 0.95);
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+  }
+
+  section {
+    padding: 1.5rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  main {
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+}
